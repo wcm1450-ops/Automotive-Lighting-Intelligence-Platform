@@ -1,0 +1,6 @@
+{
+  "name": "智慧車燈情資平台",
+  "description": "智慧車燈情資平台（Automotive Lighting Intelligence Platform）提供車燈產業資訊自動蒐集、多來源智能分類、全球趨勢與專利佈局分析、競爭者動態追蹤與 AI 週報智慧生成的一站式管理階層決策情報系統。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
